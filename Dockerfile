@@ -13,8 +13,8 @@ COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
 RUN corepack enable
 
 WORKDIR /openclaw
-ARG OPENCLAW_GIT_REF=v2026.10.7
-ARG OPENCLAW_GIT_SHA=157d8c2bc3ea2fa183afdc11088e69690bf8e64e
+ARG OPENCLAW_GIT_REF=v2026.12.21
+ARG OPENCLAW_GIT_SHA=65b513ad40242d1357f02104f3d2a30d1681f6d6
 RUN git clone --depth 1 --branch "${OPENCLAW_GIT_REF}" https://github.com/openclaw/openclaw.git . \
   && test "$(git rev-parse HEAD)" = "${OPENCLAW_GIT_SHA}"
 
